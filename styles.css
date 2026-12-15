@@ -1,3 +1,35 @@
+@font-face {
+  font-family: "Crimson Pro";
+  src: url("assets/fonts/crimsonpro-normal.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Crimson Pro";
+  src: url("assets/fonts/crimsonpro-italic.woff2") format("woff2");
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Source Sans 3";
+  src: url("assets/fonts/sourcesans3-normal.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Source Sans 3";
+  src: url("assets/fonts/sourcesans3-italic.woff2") format("woff2");
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+}
+
 :root {
   color-scheme: light;
   --bg: #ffffff;
@@ -11,7 +43,8 @@
   --accent-soft: #f6f8fa;
   --sky: #96bee6;
   --radius: 2px;
-  --sans: "Segoe UI", system-ui, sans-serif;
+  --sans: "Source Sans 3", "Segoe UI", Arial, sans-serif;
+  --serif: "Crimson Pro", Georgia, "Times New Roman", serif;
 }
 
 * {
@@ -67,7 +100,7 @@ a:hover {
   align-items: center;
   gap: 14px;
   color: #ffffff;
-  font-family: var(--sans);
+  font-family: var(--serif);
   font-size: 22px;
 }
 
@@ -134,7 +167,7 @@ a:hover {
 .section h2 {
   margin: 0;
   color: var(--heading);
-  font-family: var(--sans);
+  font-family: var(--serif);
   line-height: 1.12;
 }
 
@@ -146,7 +179,7 @@ a:hover {
 .role {
   margin: 8px 0 0;
   color: var(--heading);
-  font-family: var(--sans);
+  font-family: var(--serif);
   text-align: center;
 }
 
@@ -233,7 +266,7 @@ a:hover {
 .section h3 {
   margin: 0 0 8px;
   color: var(--heading);
-  font-family: var(--sans);
+  font-family: var(--serif);
   font-size: 18px;
 }
 
@@ -315,6 +348,7 @@ a:hover {
 }
 
 .publication-list li {
+  font-family: var(--serif);
   margin: 0 0 20px;
   padding-left: 6px;
   color: var(--muted);
@@ -437,7 +471,7 @@ a:focus-visible { outline: 3px solid var(--sky); outline-offset: 5px; }
 .skip-link { position: fixed; top: -100px; left: 16px; z-index: 20; padding: 12px; background: #fff; }
 .skip-link:focus { top: 12px; }
 .page-content { width: min(920px, calc(100% - 44px)); margin: 52px auto 72px; min-height: 58vh; }
-.section h1 { margin: 0; color: var(--heading); font-family: var(--sans); font-size: 36px; line-height: 1.15; }
+.section h1 { margin: 0; color: var(--heading); font-family: var(--serif); font-size: 36px; line-height: 1.15; }
 .page-content > .section { border-bottom: 0; padding-top: 12px; }
 .site-footer { border-top: 1px solid var(--line); padding: 24px 22px; text-align: center; font-family: var(--sans); font-size: 14px; color: var(--muted); }
 .site-footer > a:last-child { margin-left: 20px; }
@@ -512,7 +546,7 @@ a:focus-visible { outline: 3px solid var(--sky); outline-offset: 5px; }
 /* Conference presentations grouped by year. */
 .presentation-year { margin-top: 24px; padding-top: 20px; border-top: 1px solid #b9c8da; }
 .presentation-year > h3 { font-size: 25px; }
-.presentation-list h4 { margin: 0 0 8px; color: var(--heading); font-family: var(--sans); font-size: 19px; line-height: 1.4; }
+.presentation-list h4 { margin: 0 0 8px; color: var(--heading); font-family: var(--serif); font-size: 19px; line-height: 1.4; }
 
 .service-group > article + article { margin-top: 24px; padding-top: 24px; border-top: 1px solid var(--line); }
 
